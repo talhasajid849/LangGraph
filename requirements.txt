@@ -1,0 +1,9 @@
+
+# LangChain
+langchain
+langchain-core
+langchain-community
+langchain-openai
+
+# Environment Variables
+python-dotenv
