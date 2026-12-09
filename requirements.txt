@@ -4,6 +4,10 @@ langchain
 langchain-core
 langchain-community
 langchain-openai
+langgraph
 
 # Environment Variables
 python-dotenv
+
+
+grandalf
