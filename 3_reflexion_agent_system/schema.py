@@ -16,3 +16,11 @@ class AnswerQuestion(BaseModel):
     reflection: Reflection = Field(
         description="Your reflection on the initital answer."
     )
+
+
+class RevisedAnswer(AnswerQuestion):
+    """Revised your original answer to your question."""
+
+    reference: List[str] = Field(
+        description="Citations motivating your updated answer."
+    )
